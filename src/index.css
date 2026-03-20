@@ -1,0 +1,14 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Prevent horizontal scroll from glow gradients, etc. */
+#root {
+  min-height: 100%;
+  overflow-x: hidden;
+}

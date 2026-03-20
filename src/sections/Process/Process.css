@@ -1,0 +1,140 @@
+.process-root {
+  padding: 100px 20px;
+  background:
+    radial-gradient(1200px circle at 0% 0%, rgba(251, 191, 36, 0.14), transparent 50%),
+    radial-gradient(900px circle at 100% 100%, rgba(59, 130, 246, 0.16), transparent 55%),
+    #070a12;
+  color: #e5e7eb;
+}
+
+.process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.process-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.process-overline {
+  display: inline-block;
+  color: #fbbf24;
+  letter-spacing: 0.28em;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.process-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.process-subtitle {
+  font-size: 15px;
+  color: #a3aab7;
+  max-width: 620px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.process-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.process-grid::before {
+  content: "";
+  position: absolute;
+  top: 54px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    rgba(148, 163, 184, 0.0),
+    rgba(148, 163, 184, 0.6),
+    rgba(148, 163, 184, 0.0)
+  );
+  pointer-events: none;
+}
+
+.process-card {
+  position: relative;
+  padding: 26px 22px 24px;
+  border-radius: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 0.98), rgba(15, 23, 42, 0.9));
+  box-shadow: 0 18px 65px rgba(0, 0, 0, 0.7);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.process-card::before {
+  content: "";
+  position: absolute;
+  top: 42px;
+  left: 50%;
+  width: 2px;
+  height: 32px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    to bottom,
+    rgba(148, 163, 184, 0.2),
+    rgba(148, 163, 184, 0.0)
+  );
+}
+
+.process-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.85);
+  border-color: rgba(251, 191, 36, 0.75);
+}
+
+.process-step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid rgba(251, 191, 36, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 13px;
+  color: #fbbf24;
+  margin: 0 auto 12px;
+  background-color: rgba(2, 6, 23, 0.9);
+}
+
+.process-step-label {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.process-step-desc {
+  font-size: 14px;
+  color: #a3aab7;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .process-root {
+    padding: 80px 16px;
+  }
+
+  .process-grid::before {
+    display: none;
+  }
+
+  .process-card::before {
+    display: none;
+  }
+}
